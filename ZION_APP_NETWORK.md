@@ -20,7 +20,7 @@ This map lists related references, not evidence of reciprocal links, deployed ca
 ## Network
 - Hub: https://github.com/Zion-support/zion-app-network — https://ziontechgroup.com/zion-app-network/
 - Sports and venue map: https://github.com/Zion-support/zion-app-network/blob/main/INTERLINKS-batch98-sports-venue.md
-- Homepage: https://ziontechgroup.com
-- 🧭 **Free online Discovery (EN):** https://ziontechgroup.com/en/discovery/ — optional email-summary request; delivery is not guaranteed.
+- Homepage (EN): https://ziontechgroup.com/en/
+- 🧭 **Free online Discovery (EN):** https://ziontechgroup.com/en/discovery/#dq — free online questionnaire; email delivery has not been verified.
 
 © 2026 Zion Tech Group
