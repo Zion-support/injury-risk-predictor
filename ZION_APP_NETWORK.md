@@ -1,8 +1,10 @@
 # 🌐 Zion AI App Network — Interlinks
 
-This app is part of **Batch 98 — Sports, Venue & Entertainment AI** in the Zion AI App Network.
+This historical reference is listed in **Batch 98 — Sports, Venue & Entertainment AI** in the Zion AI App Network.
 
-## Batch 98 apps (full mesh)
+This map lists related references, not evidence of reciprocal links, deployed capabilities or working integrations.
+
+## Batch 98 historical references
 - [Athlete Performance Analyzer](https://github.com/Zion-support/athlete-performance-analyzer) — https://ziontechgroup.com/athlete-performance-analyzer/
 - [Injury Risk Predictor](https://github.com/Zion-support/injury-risk-predictor) — https://ziontechgroup.com/injury-risk-predictor/
 - [Match Day Ops Planner](https://github.com/Zion-support/match-day-ops-planner) — https://ziontechgroup.com/match-day-ops-planner/
@@ -12,13 +14,13 @@ This app is part of **Batch 98 — Sports, Venue & Entertainment AI** in the Zio
 - [Team Performance Analytics](https://github.com/Zion-support/team-performance-analytics) — https://ziontechgroup.com/team-performance-analytics/
 - [Sports Video Highlights](https://github.com/Zion-support/sports-video-highlights) — https://ziontechgroup.com/sports-video-highlights/
 
-## Related apps
+## Related historical references
 - [Athlete Load Monitor](https://github.com/Zion-support/athlete-load-monitor) · [Injury Risk Monitor](https://github.com/Zion-support/injury-risk-monitor) · [Recovery Readiness Coach](https://github.com/Zion-support/recovery-readiness-coach)
 
 ## Network
 - Hub: https://github.com/Zion-support/zion-app-network — https://ziontechgroup.com/zion-app-network/
-- Spotlight: https://github.com/Zion-support/zion-app-network/blob/main/SPOTLIGHT-2026-10-06-BATCH98.md
+- Sports and venue map: https://github.com/Zion-support/zion-app-network/blob/main/INTERLINKS-batch98-sports-venue.md
 - Homepage: https://ziontechgroup.com
-- 🧭 **Free AI Discovery (always online, always free):** https://ziontechgroup.com/discovery/ — instant report emailed to you + commercial@ziontechgroup.com
+- 🧭 **Free online Discovery (EN):** https://ziontechgroup.com/en/discovery/ — optional email-summary request; delivery is not guaranteed.
 
 © 2026 Zion Tech Group
